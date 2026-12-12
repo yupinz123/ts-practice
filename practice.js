@@ -17,7 +17,8 @@
 // let 1st = 1;
 // let var
 
-const object = {
-    key: "value"
-};
-console.log(object.key);
+// const object = {
+//     key: "value"
+// };
+// object.key = "new value";
+// console.log(object.key);
