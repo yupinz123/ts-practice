@@ -22,3 +22,12 @@
 // };
 // object.key = "new value";
 // console.log(object.key);
+
+const a = 7;
+if (a > 10) {
+    console.log("大きい");
+} else if (a > 5) {
+    console.log("ふつう");
+} else {
+    console.log("小さい");
+}
