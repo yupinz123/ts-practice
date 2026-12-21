@@ -2,7 +2,7 @@ const a = 7;
 const b = 2;
 const operator = "*";
 
-if (operator ==="+") {
+if (operator === "+") {
     console.log(`${a} + ${b} = ${a + b}`);
 } else if (operator === "-") {
     console.log(`${a} - ${b} = ${a - b}`);
