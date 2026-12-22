@@ -49,9 +49,39 @@
 // console.log(echo(1));
 // console.log(echo());
 
-function addPrefix(text, prefix) {
-    const pre = prefix || "default" ;
-    return pre + text;
-}
-console.log(addPrefix("文字列"));
-console.log(addPrefix("文字列", "カスタム"));
+// function addPrefix(text, prefix) {
+//     const pre = prefix || "default" ;
+//     return pre + text;
+// }
+// console.log(addPrefix("文字列"));
+// console.log(addPrefix("文字列", "カスタム"));
+
+// function fn() {
+//     console.log("fnが呼び出されました");
+// }
+// // 関数`fn`を`myFunc`変数に代入している
+// const myFunc = fn;
+// myFunc();
+
+// factorialは関数の外から呼び出せる名前
+// innerFactは関数の外から呼び出せない名前
+// const factorial = function innerFact(n) {
+//     if (n === 0) {
+//         return 1;
+//     }
+//     // innerFactを再帰的に呼び出している
+//     return n * innerFact(n - 1);
+// };
+// console.log(factorial(3)); // => 6
+
+//無名関数
+// const a = function (x,y) {
+//     return [x, y];
+// }
+// console.log(a(1, 2));
+// console.log(a(1));
+
+//Arrow Function
+const a = (x, y) => [x, y];
+console.log(a(1, 2));
+console.log(a(1));
