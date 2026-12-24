@@ -82,6 +82,16 @@
 // console.log(a(1));
 
 //Arrow Function
-const a = (x, y) => [x, y];
-console.log(a(1, 2));
-console.log(a(1));
+// const a = (x, y) => [x, y];
+// console.log(a(1, 2));
+// console.log(a(1));
+
+const a = [1,2,3];
+a.forEach(cv => {
+    console.log(cv);
+});
+
+const c = [1,2,3];
+for (const v of c) {
+    console.log(v);
+}
