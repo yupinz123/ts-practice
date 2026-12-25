@@ -86,12 +86,18 @@
 // console.log(a(1, 2));
 // console.log(a(1));
 
-const a = [1,2,3];
-a.forEach(cv => {
-    console.log(cv);
-});
+// const a = [1,2,3];
+// a.forEach(cv => {
+//     console.log(cv);
+// });
 
-const c = [1,2,3];
-for (const v of c) {
-    console.log(v);
-}
+// const c = [1,2,3];
+// for (const v of c) {
+//     console.log(v);
+// }
+
+const game = ["原神","スタレ", "ゼンゼロ"];
+console.log(game[0]);
+console.log(game.length);
+game.push("プチプラネット");
+console.log(game);

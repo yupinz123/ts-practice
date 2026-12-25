@@ -6,4 +6,9 @@ function showTasks(tasks) {
     });
 }
 
+function addTask(list, task) {
+    list.push(task);
+}
+
+addTask(tasks, "ゲームやる");
 showTasks(tasks);
