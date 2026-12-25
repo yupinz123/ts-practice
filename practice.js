@@ -96,8 +96,20 @@
 //     console.log(v);
 // }
 
-const game = ["原神","スタレ", "ゼンゼロ"];
-console.log(game[0]);
-console.log(game.length);
-game.push("プチプラネット");
+// const game = ["原神","スタレ", "ゼンゼロ"];
+// console.log(game[0]);
+// console.log(game.length);
+// game.push("プチプラネット");
+// console.log(game);
+
+// const title = "名前";
+
+const game = {
+    "title": "原神",
+    "Clear": false,
+    "price": 10000
+};
+console.log(game.title);
+console.log(game);
+game.Clear = true;
 console.log(game);
