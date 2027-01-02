@@ -6,18 +6,18 @@ const tasks: Task[] = [
     { title: "部屋を片付ける", done: false }
 ];
 
-function showTasks(tasks) {
+function showTasks(tasks: Task[]): void {
     tasks.forEach((todo, index) => {
         const mark = todo.done ? "[x]" : "[ ]";
         console.log(`${index + 1}. ${mark}${todo.title}`);
     });
 }
 
-function addTask(list, task) {
+function addTask(list: Task[], task: string): void{
     list.push({title: task, done: false});
 }
 
-function completeTask(list, number) {
+function completeTask(list: Task[], number: number): void {
     if (isValidNumber(list, number) === false) {
         console.log("無効なタスク番号です");
         return;
@@ -25,7 +25,7 @@ function completeTask(list, number) {
     list[number-1].done = true;
 }
 
-function deleteTask(list, number) {
+function deleteTask(list: Task[], number: number): void{
     if (isValidNumber(list, number) === false) {
         console.log("無効なタスク番号です");
         return;
@@ -33,7 +33,7 @@ function deleteTask(list, number) {
     list.splice(number-1, 1);
 }
 
-function isValidNumber(list, number) {
+function isValidNumber(list: Task[], number: number): boolean {
     return 1 <= number && number <= list.length;
 }
 
